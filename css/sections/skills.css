@@ -59,8 +59,8 @@
     border-radius: 7px;
     border: 1px solid rgba(74, 74, 74, 0.035);
 
-    background: #D5D2CE;
-    color: #4A4A4A;
+    background: var(--color-accent);
+    color: white;
 
     font-family: "Inter", sans-serif;
     font-size: 0.82rem;
